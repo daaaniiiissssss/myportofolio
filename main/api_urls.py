@@ -5,7 +5,8 @@ from main import api_views
 app_name = "api"
 
 urlpatterns = [
-    # Education (Tutorial 07)
+    path("auth/token/", api_views.auth_token, name="auth-token"),
+    path("auth/logout/", api_views.auth_logout, name="auth-logout"),
     path("education/", api_views.education_list, name="education-list"),
     path(
         "education/<int:education_id>/",
